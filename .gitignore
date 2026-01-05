@@ -1,0 +1,12 @@
+# Ignorar archivos de datos
+*.csv
+*.xlsx
+*.pkl
+
+# Ignorar basura de Python
+__pycache__/
+*.pyc
+
+# Ignorar entornos virtuales (si tienes uno)
+venv/
+.env

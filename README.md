@@ -1,0 +1,1 @@
+Herramienta CLI que ingiere CSVs sensibles y escupe réplicas anónimas manteniendo la distribución estadística para equipos de QA
